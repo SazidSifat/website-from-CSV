@@ -3,7 +3,7 @@ import React from "react";
 export default function Hero() {
   return (
     <section className="hero">
-      <h1>Speedy delivery service in dhaka.</h1>
+      <h1>Fast delivery service in dhaka.</h1>
     </section>
   );
 }

@@ -88,7 +88,7 @@ async function generateWebsite(siteData, index, total) {
         console.log("* Installing dependencies...");
         await execPromise("npm i", { cwd: sitePath });
 
-        console.log(`   ✅ ${domain} generated successfully!`);
+        console.log(`${domain} generated successfully!`);
         results.success.push(domain);
     } catch (error) {
         console.error(`Error generating ${domain}:`, error.message);
