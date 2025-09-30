@@ -1,0 +1,12 @@
+{
+  "name": "csv-website-generator",
+  "version": "1.0.0",
+  "description": "Generate multiple React websites from CSV data",
+  "scripts": {
+    "start": "node scripts/generate.js"
+  },
+  "dependencies": {
+    "csv-parser": "^3.0.0",
+    "fs-extra": "^11.1.1"
+  }
+}
